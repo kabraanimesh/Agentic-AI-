@@ -1,4 +1,4 @@
-# Agentic AI: Learning Projects
+# Agentic AI: Starter pack from 2025
 
 Hands-on notebooks and small apps from learning to build with LLMs, working up from basic model calls to a tool-using shopping agent. Built mainly with [LangChain](https://python.langchain.com/), Groq, Google Gemini, Chroma and Streamlit.
 
